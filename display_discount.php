@@ -1,5 +1,5 @@
 <?php
-    // get the data from the form
+   $error_messege = "";
     $product_description = $_POST['product_description'];
     $list_price = $_POST['list_price'];
     $discount_percent = $_POST['discount_percent'];
@@ -21,11 +21,8 @@
         $error_message = 'Discount percent must be greater than 0.';
     }
     
-    // if an error message exists, go to the index page
-    if ($error_message != '') {
-        include('index.php');
-        exit();
-    }
+  
+   
 
     // calculate the discount
     $discount = $list_price * $discount_percent * .01;
